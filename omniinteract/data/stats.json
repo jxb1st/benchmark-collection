@@ -1,0 +1,165 @@
+{
+ "videos": 250,
+ "slots": 1430,
+ "subsets": {
+  "Daily life, Chinese": {
+   "videos": 150,
+   "slots": 942
+  },
+  "Mathematics, English": {
+   "videos": 60,
+   "slots": 120
+  },
+  "Task monitoring, English": {
+   "videos": 40,
+   "slots": 368
+  }
+ },
+ "types": {
+  "Real-time": 638,
+  "Proactive": 184,
+  "Nested": 240,
+  "Monitoring": 368
+ },
+ "realtime_by_subset": {
+  "daily life": 518,
+  "mathematics": 120
+ },
+ "nested_pairs": 120,
+ "interruptions": {
+  "1Q1A": 147,
+  "1QnA": 45
+ },
+ "slots_per_1q1a_video": {
+  "4": 60,
+  "2": 60,
+  "8": 45,
+  "7": 25,
+  "9": 9,
+  "6": 6,
+  "10": 5
+ },
+ "qna_labels": {
+  "instruction": 194,
+  "error,correction": 75,
+  "instruction,other": 40,
+  "error": 39,
+  "correction": 9,
+  "other": 8,
+  "other,instruction": 2,
+  "error,instruction": 1
+ },
+ "qna_label_groups": [
+  [
+   "Next step",
+   237,
+   "the next instruction once the previous step is done"
+  ],
+  [
+   "Error alert",
+   115,
+   "a mistake the person just made"
+  ],
+  [
+   "Correction",
+   84,
+   "how to put the mistake right"
+  ],
+  [
+   "Other",
+   50,
+   "acknowledgments and remarks"
+  ]
+ ],
+ "qna_sources": {
+  "CaptainCook4D": 38,
+  "EgoPER": 2
+ },
+ "qna_answers_per_video": {
+  "n": 40,
+  "min": 5.0,
+  "median": 9.0,
+  "mean": 9.2,
+  "max": 16.0,
+  "sum_hours": 0.1
+ },
+ "qna_dropped_late": 389,
+ "qna_activities": {
+  "microwave egg sandwich": 6,
+  "microwave mug pizza": 4,
+  "spicy tuna avocado wraps": 4,
+  "coffee": 3,
+  "herb omelet with fried tomatoes": 3,
+  "tomato mozzarella salad": 3,
+  "breakfast burritos": 2,
+  "cucumber raita": 2,
+  "ramen": 2,
+  "blender banana pancakes": 1,
+  "butter corn cup": 1,
+  "cheese pimiento": 1,
+  "dressed up meatballs": 1,
+  "microwave french toast": 1,
+  "mug cake": 1,
+  "pinwheels": 1,
+  "sauted mushrooms": 1,
+  "spiced hot chocolate": 1,
+  "tomato chutney": 1,
+  "zoodles": 1
+ },
+ "duration_s": {
+  "1q1a": {
+   "n": 150,
+   "min": 122.1,
+   "median": 301.5,
+   "mean": 251.0,
+   "max": 393.3,
+   "sum_hours": 10.5
+  },
+  "1q1a_math": {
+   "n": 60,
+   "min": 291.8,
+   "median": 301.9,
+   "mean": 301.8,
+   "max": 315.3,
+   "sum_hours": 5.0
+  },
+  "1qna": {
+   "n": 40,
+   "min": 200.4,
+   "median": 300.0,
+   "mean": 297.5,
+   "max": 300.0,
+   "sum_hours": 3.3
+  }
+ },
+ "answer_gap_s": {
+  "Real-time": {
+   "n": 638,
+   "min": -121.0,
+   "median": 3.0,
+   "mean": 3.7,
+   "max": 95.0,
+   "sum_hours": 0.7
+  },
+  "Proactive": {
+   "n": 184,
+   "min": 3.0,
+   "median": 19.0,
+   "mean": 21.6,
+   "max": 84.0,
+   "sum_hours": 1.1
+  }
+ },
+ "formats": [
+  [
+   "Spoken answer",
+   1062,
+   "free text in the user's language, spoken; GPT-4o scores correctness and coverage against the reference, and the time of the first phrase that establishes the answer sets the timeliness factor"
+  ],
+  [
+   "Timed step responses",
+   368,
+   "one instruction, then one spoken response per step boundary or mistake, about the current step only; scored the same way"
+  ]
+ ]
+}

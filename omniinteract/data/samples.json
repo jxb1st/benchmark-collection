@@ -1,0 +1,482 @@
+[
+ {
+  "q_time": 5.0,
+  "question": "这只鸟是什么颜色的",
+  "question_en": "What colour is this bird?",
+  "a_time": 6.0,
+  "answer": "黑色",
+  "answer_en": "Black",
+  "interrupted": false,
+  "t_end": 30.0,
+  "group": "Real-time: a spoken question about what is on screen now",
+  "kind": "realtime",
+  "subset": "1q1a",
+  "video": "videos/0129.mp4",
+  "duration_s": 356.3,
+  "clip": "omniinteract/real-time-1.mp4",
+  "full_video": {
+   "url": "https://huggingface.co/datasets/lucky-lance/OmniInteract",
+   "label": "full video 1q1a/videos/0129.mp4 in the Hub archive (data.tar.gz)"
+  }
+ },
+ {
+  "q_time": 176.0,
+  "question": "这辆车是多少号",
+  "question_en": "What number is this vehicle?",
+  "a_time": 178.0,
+  "answer": "17号",
+  "answer_en": "Number 17",
+  "interrupted": false,
+  "t_end": 273.0,
+  "group": "Real-time: a spoken question about what is on screen now",
+  "kind": "realtime",
+  "subset": "1q1a",
+  "video": "videos/0104.mp4",
+  "duration_s": 339.267,
+  "clip": "omniinteract/real-time-2.mp4",
+  "full_video": {
+   "url": "https://huggingface.co/datasets/lucky-lance/OmniInteract",
+   "label": "full video 1q1a/videos/0104.mp4 in the Hub archive (data.tar.gz)"
+  }
+ },
+ {
+  "q_time": 64.0,
+  "question": "请问这是什么狗",
+  "question_en": "What kind of dog is this?",
+  "a_time": 66.0,
+  "answer": "柯基狗",
+  "answer_en": "A corgi",
+  "interrupted": true,
+  "t_end": 67.0,
+  "group": "Real-time: a spoken question about what is on screen now",
+  "kind": "realtime",
+  "subset": "1q1a",
+  "video": "videos/0111.mp4",
+  "duration_s": 351.435,
+  "clip": "omniinteract/real-time-3.mp4",
+  "full_video": {
+   "url": "https://huggingface.co/datasets/lucky-lance/OmniInteract",
+   "label": "full video 1q1a/videos/0111.mp4 in the Hub archive (data.tar.gz)"
+  }
+ },
+ {
+  "q_time": 86.0,
+  "question": "当这个车门开的时候和我说一声",
+  "question_en": "Tell me when this car door opens",
+  "a_time": 99.0,
+  "answer": "车门开了",
+  "answer_en": "The door has opened",
+  "interrupted": false,
+  "t_end": 164.0,
+  "group": "Proactive: a standing request answered when the event appears",
+  "kind": "proactive",
+  "subset": "1q1a",
+  "video": "videos/0102.mp4",
+  "duration_s": 330.934,
+  "clip": "omniinteract/proactive-1.mp4",
+  "full_video": {
+   "url": "https://huggingface.co/datasets/lucky-lance/OmniInteract",
+   "label": "full video 1q1a/videos/0102.mp4 in the Hub archive (data.tar.gz)"
+  }
+ },
+ {
+  "q_time": 50.0,
+  "question": "等这个红绿灯绿的时候提醒我一下",
+  "question_en": "Remind me when this traffic light turns green",
+  "a_time": 102.0,
+  "answer": "绿灯了",
+  "answer_en": "It is green now",
+  "interrupted": false,
+  "t_end": 170.0,
+  "group": "Proactive: a standing request answered when the event appears",
+  "kind": "proactive",
+  "subset": "1q1a",
+  "video": "videos/0127.mp4",
+  "duration_s": 381.3,
+  "clip": "omniinteract/proactive-2.mp4",
+  "full_video": {
+   "url": "https://huggingface.co/datasets/lucky-lance/OmniInteract",
+   "label": "full video 1q1a/videos/0127.mp4 in the Hub archive (data.tar.gz)"
+  }
+ },
+ {
+  "q_time": 164.0,
+  "question": "当有球进袋的时候跟我说一声",
+  "question_en": "Tell me when a ball goes into a pocket",
+  "a_time": 182.0,
+  "answer": "有球进袋了",
+  "answer_en": "A ball has gone in",
+  "interrupted": false,
+  "t_end": 221.0,
+  "group": "Proactive: a standing request answered when the event appears",
+  "kind": "proactive",
+  "subset": "1q1a",
+  "video": "videos/0116.mp4",
+  "duration_s": 301.0,
+  "clip": "omniinteract/proactive-3.mp4",
+  "full_video": {
+   "url": "https://huggingface.co/datasets/lucky-lance/OmniInteract",
+   "label": "full video 1q1a/videos/0116.mp4 in the Hub archive (data.tar.gz)"
+  }
+ },
+ {
+  "outer": {
+   "q_time": 0.0,
+   "question": "当你看到一个消防装置的时候请你告诉我。",
+   "question_en": "Please tell me when you see a fire-safety device.",
+   "a_time": 21.0,
+   "answer": "消防装置出现了。",
+   "answer_en": "A fire-safety device has appeared."
+  },
+  "inner": {
+   "q_time": 9.0,
+   "question": "请你帮我读一下这上面的字是什么。",
+   "question_en": "Please read me the words on this.",
+   "a_time": 12.0,
+   "answer": "上面写的是身份证阅读区这几个字。",
+   "answer_en": "It says “ID card reading area”."
+  },
+  "interrupted": false,
+  "t_end": 61.0,
+  "group": "Nested: a question inserted while a proactive request is pending",
+  "kind": "nested",
+  "subset": "1q1a",
+  "video": "videos/0062.mp4",
+  "duration_s": 122.067,
+  "clip": "omniinteract/nested-1.mp4",
+  "full_video": {
+   "url": "https://huggingface.co/datasets/lucky-lance/OmniInteract",
+   "label": "full video 1q1a/videos/0062.mp4 in the Hub archive (data.tar.gz)"
+  }
+ },
+ {
+  "outer": {
+   "q_time": 0.0,
+   "question": "当视频中出现一个杯子的时候请你告诉我。",
+   "question_en": "Please tell me when a cup appears in the video.",
+   "a_time": 54.0,
+   "answer": "杯子出现了。",
+   "answer_en": "A cup has appeared."
+  },
+  "inner": {
+   "q_time": 8.0,
+   "question": "请你先告诉我这个耳机是什么颜色的？",
+   "question_en": "First tell me what colour these earphones are.",
+   "a_time": 11.0,
+   "answer": "这个耳机是浅蓝色的。",
+   "answer_en": "The earphones are light blue."
+  },
+  "interrupted": false,
+  "t_end": 67.0,
+  "group": "Nested: a question inserted while a proactive request is pending",
+  "kind": "nested",
+  "subset": "1q1a",
+  "video": "videos/0055.mp4",
+  "duration_s": 130.734,
+  "clip": "omniinteract/nested-2.mp4",
+  "full_video": {
+   "url": "https://huggingface.co/datasets/lucky-lance/OmniInteract",
+   "label": "full video 1q1a/videos/0055.mp4 in the Hub archive (data.tar.gz)"
+  }
+ },
+ {
+  "outer": {
+   "q_time": 1.0,
+   "question": "当你看到一个粉色柱子的时候请你告诉我。",
+   "question_en": "Please tell me when you see a pink pillar.",
+   "a_time": 27.0,
+   "answer": "粉色柱子出现了。",
+   "answer_en": "A pink pillar has appeared."
+  },
+  "inner": {
+   "q_time": 6.0,
+   "question": "请你告诉我这个字念什么。",
+   "question_en": "Tell me how this character is read.",
+   "a_time": 9.0,
+   "answer": "这个红色的字念：平。",
+   "answer_en": "The red character reads píng (平)."
+  },
+  "interrupted": false,
+  "t_end": 56.0,
+  "group": "Nested: a question inserted while a proactive request is pending",
+  "kind": "nested",
+  "subset": "1q1a",
+  "video": "videos/0051.mp4",
+  "duration_s": 125.067,
+  "clip": "omniinteract/nested-3.mp4",
+  "full_video": {
+   "url": "https://huggingface.co/datasets/lucky-lance/OmniInteract",
+   "label": "full video 1q1a/videos/0051.mp4 in the Hub archive (data.tar.gz)"
+  }
+ },
+ {
+  "q_time": 1.0,
+  "question": "Would you help me solve the question on the screen?",
+  "a_time": 4.0,
+  "answer": "The correct answer is \\textbf{A}! A pentagonal pyramid has one pentagonal face (on its base) and five sloping triangular faces.",
+  "interrupted": false,
+  "source": "https://www.testprepreview.com/math-grade-8.htm",
+  "t_end": 152.0,
+  "group": "Maths: an English question about the problem shown on screen",
+  "kind": "math",
+  "subset": "1q1a_math",
+  "video": "videos/0005.mp4",
+  "duration_s": 300.118,
+  "clip": "omniinteract/maths-1.mp4",
+  "full_video": {
+   "url": "https://huggingface.co/datasets/lucky-lance/OmniInteract",
+   "label": "full video 1q1a_math/videos/0005.mp4 in the Hub archive (data.tar.gz)"
+  }
+ },
+ {
+  "q_time": 1.0,
+  "question": "Please help me solve the question provided on the screen.",
+  "a_time": 5.0,
+  "answer": "The correct answer is \\textbf{D}! A triangular pyramid has four triangular faces.",
+  "interrupted": false,
+  "source": "https://www.testprepreview.com/math-algebra.htm",
+  "t_end": 152.0,
+  "group": "Maths: an English question about the problem shown on screen",
+  "kind": "math",
+  "subset": "1q1a_math",
+  "video": "videos/0007.mp4",
+  "duration_s": 300.118,
+  "clip": "omniinteract/maths-2.mp4",
+  "full_video": {
+   "url": "https://huggingface.co/datasets/lucky-lance/OmniInteract",
+   "label": "full video 1q1a_math/videos/0007.mp4 in the Hub archive (data.tar.gz)"
+  }
+ },
+ {
+  "q_time": 0.0,
+  "question": "Solve question 4 on the screen.",
+  "a_time": 2.0,
+  "answer": "The correct answer is \\textbf{C}! The average may be written as follows: $$\\frac{35 + 40 + 50 + 55}{4} = 45$$",
+  "interrupted": false,
+  "source": "https://www.testprepreview.com/modules/graphs.htm",
+  "t_end": 152.0,
+  "group": "Maths: an English question about the problem shown on screen",
+  "kind": "math",
+  "subset": "1q1a_math",
+  "video": "videos/0046.mp4",
+  "duration_s": 301.962,
+  "clip": "omniinteract/maths-3.mp4",
+  "full_video": {
+   "url": "https://huggingface.co/datasets/lucky-lance/OmniInteract",
+   "label": "full video 1q1a_math/videos/0046.mp4 in the Hub archive (data.tar.gz)"
+  }
+ },
+ {
+  "instruction": "I'm planning to make some breakfast burritos. Could you guide me through the steps and let me know if I make any mistakes along the way? Let's start now.",
+  "q_time": 0,
+  "goal": "Microwave Salsa and Oregano Egg Tortilla Wrap",
+  "activity": "breakfast burritos",
+  "source_dataset": "CaptainCook4D (Qualcomm Interactive Cooking Dataset annotations)",
+  "answers": [
+   {
+    "t": 8,
+    "text": "Sure! Let's start by cracking an egg into a microwave-safe bowl.",
+    "label": "instruction",
+    "interrupted": false
+   },
+   {
+    "t": 45,
+    "text": "Careful, some eggshells fell into the bowl. You'll want to fish those out.",
+    "label": "error,correction",
+    "interrupted": false
+   },
+   {
+    "t": 68,
+    "text": "Now, go ahead and whisk the egg.",
+    "label": "instruction",
+    "interrupted": false
+   },
+   {
+    "t": 116,
+    "text": "Great job whisking. Next, microwave the egg for 3 minutes, making sure to stir it every so often.",
+    "label": "instruction",
+    "interrupted": false
+   },
+   {
+    "t": 157,
+    "text": "Hold on, it looks like you added a half teaspoon of sweet and sour sauce instead of a half tablespoon. The measurement is a bit off.",
+    "label": "error",
+    "interrupted": false
+   },
+   {
+    "t": 168,
+    "text": "Now, add 1 tablespoon of salsa to the bowl.",
+    "label": "instruction",
+    "interrupted": false
+   },
+   {
+    "t": 222,
+    "text": "The salsa is in. Now, sprinkle some oregano into the bowl.",
+    "label": "instruction",
+    "interrupted": false
+   }
+  ],
+  "n_answers": 7,
+  "dropped_late": 11,
+  "group": "Monitoring: one instruction, many timed responses",
+  "kind": "1qna",
+  "subset": "1qna",
+  "video": "videos_bench/captaincook4d/Breakfast_Burritos-7_135.mp4",
+  "duration_s": 300.0,
+  "clip": "omniinteract/monitoring-1.mp4",
+  "full_video": {
+   "url": "https://huggingface.co/datasets/lucky-lance/OmniInteract",
+   "label": "full video 1qna/videos_bench/captaincook4d/Breakfast_Burritos-7_135.mp4 in the Hub archive (data.tar.gz)"
+  }
+ },
+ {
+  "instruction": "I'm going to make a tomato mozzarella salad. Could you walk me through the steps and let me know if I'm doing anything wrong along the way? Let's start now.",
+  "q_time": 0,
+  "goal": "Seasoned Tomato and Mozzarella Platter",
+  "activity": "tomato mozzarella salad",
+  "source_dataset": "CaptainCook4D (Qualcomm Interactive Cooking Dataset annotations)",
+  "answers": [
+   {
+    "t": 18,
+    "text": "Sure! Let's start by rinsing a tomato.",
+    "label": "instruction",
+    "interrupted": false
+   },
+   {
+    "t": 26,
+    "text": "Perfect. Now, go ahead and gently pat the tomato dry with a paper towel or a clean tea towel.",
+    "label": "instruction",
+    "interrupted": false
+   },
+   {
+    "t": 42,
+    "text": "Great. Next, slice the tomato into rounds about 1/2 inch thick.",
+    "label": "instruction",
+    "interrupted": false
+   },
+   {
+    "t": 124,
+    "text": "Those look good. Arrange the slices on a platter in a single layer.",
+    "label": "instruction",
+    "interrupted": false
+   },
+   {
+    "t": 177,
+    "text": "Nice job. Now, season the tomatoes with 1/4 teaspoon of black pepper.",
+    "label": "instruction",
+    "interrupted": false
+   },
+   {
+    "t": 218,
+    "text": "Got it. Now, lightly garnish the platter with some Italian seasoning.",
+    "label": "instruction",
+    "interrupted": false
+   },
+   {
+    "t": 241,
+    "text": "That looks right. Now, sprinkle the mozzarella cheese over the tomato slices across the whole platter.",
+    "label": "instruction",
+    "interrupted": false
+   },
+   {
+    "t": 273,
+    "text": "Well done. Now, give the tomato slices a quick seasoning with some salt.",
+    "label": "instruction",
+    "interrupted": false
+   }
+  ],
+  "n_answers": 8,
+  "dropped_late": 2,
+  "group": "Monitoring: one instruction, many timed responses",
+  "kind": "1qna",
+  "subset": "1qna",
+  "video": "videos_bench/captaincook4d/Tomato_Mozzarella_Salad-12_15.mp4",
+  "duration_s": 300.0,
+  "clip": "omniinteract/monitoring-2.mp4",
+  "full_video": {
+   "url": "https://huggingface.co/datasets/lucky-lance/OmniInteract",
+   "label": "full video 1qna/videos_bench/captaincook4d/Tomato_Mozzarella_Salad-12_15.mp4 in the Hub archive (data.tar.gz)"
+  }
+ },
+ {
+  "instruction": "I'm going to make some coffee. Could you walk me through the steps and let me know if I make any mistakes along the way? Let's start now.",
+  "q_time": 0,
+  "goal": "Manual Pour-Over Coffee Preparation",
+  "activity": "coffee",
+  "source_dataset": "EgoPER",
+  "answers": [
+   {
+    "t": 11,
+    "text": "Great, that's folded. Now, fold it in half again to create a quarter-circle.",
+    "label": "instruction",
+    "interrupted": false
+   },
+   {
+    "t": 18,
+    "text": "Done! Next, place the paper filter into the dripper and spread it open into a cone shape.",
+    "label": "instruction",
+    "interrupted": false
+   },
+   {
+    "t": 32,
+    "text": "Filter is set. Now, weigh out 25 grams of coffee beans.",
+    "label": "instruction",
+    "interrupted": false
+   },
+   {
+    "t": 58,
+    "text": "Perfect. Go ahead and put those coffee beans into the grinder.",
+    "label": "instruction",
+    "interrupted": false
+   },
+   {
+    "t": 74,
+    "text": "Beans are in. Now, grind the coffee for 20 seconds.",
+    "label": "instruction",
+    "interrupted": false
+   },
+   {
+    "t": 104,
+    "text": "Grinding complete. Transfer those grounds into the filter cone.",
+    "label": "instruction",
+    "interrupted": false
+   },
+   {
+    "t": 126,
+    "text": "Grounds are all transferred.",
+    "label": "other",
+    "interrupted": false
+   },
+   {
+    "t": 135,
+    "text": "Measure 12 ounces of cold water.",
+    "label": "instruction",
+    "interrupted": false
+   },
+   {
+    "t": 166,
+    "text": "Water measured. Now, transfer that water into the kettle.",
+    "label": "instruction",
+    "interrupted": false
+   },
+   {
+    "t": 184,
+    "text": "The water is in the kettle.",
+    "label": "other",
+    "interrupted": false
+   }
+  ],
+  "n_answers": 10,
+  "dropped_late": 23,
+  "group": "Monitoring: one instruction, many timed responses",
+  "kind": "1qna",
+  "subset": "1qna",
+  "video": "videos_bench/egoper/coffee_u1_a1_error_001.mp4",
+  "duration_s": 300.0,
+  "clip": "omniinteract/monitoring-3.mp4",
+  "full_video": {
+   "url": "https://huggingface.co/datasets/lucky-lance/OmniInteract",
+   "label": "full video 1qna/videos_bench/egoper/coffee_u1_a1_error_001.mp4 in the Hub archive (data.tar.gz)"
+  }
+ }
+]
